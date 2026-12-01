@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CollatzSequence.Core/CollatzSequence.Core.csproj" />
+  <Project Path="CollatzSequence.UI/CollatzSequence.UI.csproj" Id="3c7cafa2-861d-4044-bb82-2ee7648d67c9" />
+</Solution>
